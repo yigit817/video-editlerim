@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Portfolyom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Genel Temizlik ve Arka Plan */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #0f0f12;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navigasyon / Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(15, 15, 18, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff007f, #7f00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .social-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+            transition: color 0.3s;
+            border: 1px solid #333;
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+
+        .social-links a:hover {
+            color: #ff007f;
+            border-color: #ff007f;
+        }
+
+        /* Hero (Giriş) Bölümü */
+        .hero {
+            text-align: center;
+            padding: 100px 20px 60px 20px;
+            background: radial-gradient(circle at top, #1a0033 0%, #0f0f12 100%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Edit Galerisi Bölümü */
+        .gallery-container {
+            padding: 40px 8%;
+        }
+
+        .gallery-title {
+            font-size: 28px;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .gallery-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #ff007f;
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* Edit Kartları */
+        .edit-card {
+            background: #18181c;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .edit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(127, 0, 255, 0.2);
+            border-color: #7f00ff;
+        }
+
+        /* Video/Görsel Alanı */
+        .media-container {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Oranı */
+            background: #000;
+        }
+
+        .media-container iframe, 
+        .media-container video, 
+        .media-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .card-info h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .card-info p {
+            font-size: 14px;
+            color: #888;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #18181c;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Mobil Uyum */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .social-links a {
+                margin: 5px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">EDITZ.BY.ME</div>
+        <div class="social-links">
+            <a href="https://instagram.com/KULLANICI_ADIN" target="_blank">Instagram</a>
+            <a href="https://tiktok.com/@KULLANICI_ADIN" target="_blank">TikTok</a>
+            <a href="https://youtube.com/KULLANICI_ADIN" target="_blank">YouTube</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Yaratıcı Edit Dünyam</h1>
+        <p>After Effects, Premiere Pro ve CapCut ile hazırladığım en iyi video ve görsel edit projelerime göz atın.</p>
+    </section>
+
+    <section class="gallery-container">
+        <h2 class="gallery-title">Çalışmalarım</h2>
+        <div class="grid">
+
+            <div class="edit-card">
+                <div class="media-container">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                </div>
+                <div class="card-info">
+                    <h3>Anime / Oyun AMV Editi</h3>
+                    <p>After Effects kullanılarak ritim senkronizasyonu ve 3D kamera hareketleri ile yapılmıştır.</p>
+                </div>
+            </div>
+
+            <div class="edit-card">
+                <div class="media-container">
+                    <video controls poster="https://via.placeholder.com/600x337/18181c/ffffff?text=Video+Yukleniyor">
+                        <source src="edit-videon.mp4" type="video/mp4">
+                        Tarayıcınız video oynatmayı desteklemiyor.
+                    </video>
+                </div>
+                <div class="card-info">
+                    <h3>Valorant Montage Editi</h3>
+                    <p>Renk derecelendirmesi (Color Grading) ve özel ses efektleri (SFX) odaklı bir çalışma.</p>
+                </div>
+            </div>
+
+            <div class="edit-card">
+                <div class="media-container">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Photoshop Editi">
+                </div>
+                <div class="card-info">
+                    <h3>Cyberpunk Photoshop Manipülasyonu</h3>
+                    <p>Farklı görsellerin birleştirilmesiyle oluşturulmuş fütüristik bir konsept tasarımı.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EDITZ.BY.ME. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
